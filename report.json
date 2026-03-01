@@ -1,0 +1,39 @@
+{
+  "virus_total": {
+    "threat": true,
+    "stats": {
+      "malicious": 67,
+      "suspicious": 0,
+      "undetected": 2,
+      "harmless": 0,
+      "timeout": 0,
+      "confirmed-timeout": 0,
+      "failure": 0,
+      "type-unsupported": 7
+    }
+  },
+  "logs": {
+    "suspicious_ips": [
+      "192.168.1.100"
+    ],
+    "threshold": 20
+  },
+  "top_ips": [
+    {
+      "src_ip": "10.0.0.50",
+      "total_events": 2
+    },
+    {
+      "src_ip": "10.0.0.99",
+      "total_events": 1
+    },
+    {
+      "src_ip": "172.16.0.1",
+      "total_events": 3
+    },
+    {
+      "src_ip": "192.168.1.100",
+      "total_events": 85
+    }
+  ]
+}

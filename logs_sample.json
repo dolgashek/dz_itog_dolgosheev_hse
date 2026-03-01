@@ -1,0 +1,9 @@
+[
+  {"src_ip": "192.168.1.100", "event_type": "dns", "count": 5},
+  {"src_ip": "10.0.0.50", "event_type": "alert", "count": 2},
+  {"src_ip": "192.168.1.100", "event_type": "alert", "count": 15},
+  {"src_ip": "172.16.0.1", "event_type": "dns", "count": 3},
+  {"src_ip": "192.168.1.100", "event_type": "dns", "count": 25},
+  {"src_ip": "10.0.0.99", "event_type": "alert", "count": 1},
+  {"src_ip": "192.168.1.100", "event_type": "http", "count": 40}
+]
